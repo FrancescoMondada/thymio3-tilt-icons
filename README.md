@@ -44,5 +44,6 @@ npm run build
 
 - Vérifié: les formules reproduisent à 1° près le tableau de la mesure guidée sur un vrai robot (`tests/tilt.test.js`); le script du robot (format, 100 octets,
   comportements rendus); la liaison complète avec le faux robot; l'affichage en clair, en sombre et à 375 px.
-- **Pas essayé sur un vrai robot avec cette page.** Seuils (`r` ≥ 0,3, `q` ≥ 0,3), marge de 0, pas de 15° du cadran debout, sens horaire de l'angle debout: choix à confirmer
-  avec les développeurs de VPL3 et par l'usage.
+- **Essayé sur un vrai Thymio 3** (2026-11-17, un seul robot): la page, ainsi que le code Python qu'elle génère. Le résultat du code a été contrôlé avec `q` ≥ 0,4 (le défaut
+  de la page est 0,3) à plat, avant levé et abaissé, côté gauche abaissé, côté droit debout, sur la queue, sur le nez et à l'envers.
+- Choix à confirmer avec les développeurs de VPL3 et par l'usage: seuils (`r`, `q`, `p`), marge de 0, pas de 15° du cadran debout, sens horaire de l'angle debout.
